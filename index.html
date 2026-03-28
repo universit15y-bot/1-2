@@ -1,0 +1,49 @@
+def add(x, y):
+    return x + y
+
+def subtract(x, y):
+    return x - y
+
+def multiply(x, y):
+    return x * y
+
+def divide(x, y):
+    if y == 0:
+        return "❌ لا يمكن القسمة على صفر"
+    return x / y
+
+
+def main():
+    while True:
+        print("\n--- Calculator ---")
+        print("1. جمع")
+        print("2. طرح")
+        print("3. ضرب")
+        print("4. قسمة")
+        print("5. خروج")
+
+        choice = input("اختر العملية: ")
+
+        if choice == "5":
+            print("👋 خروج")
+            break
+
+        if choice not in ["1", "2", "3", "4"]:
+            print("❌ خيار غير صحيح")
+            continue
+
+        x = float(input("ادخل الرقم الأول: "))
+        y = float(input("ادخل الرقم الثاني: "))
+
+        if choice == "1":
+            print("النتيجة =", add(x, y))
+        elif choice == "2":
+            print("النتيجة =", subtract(x, y))
+        elif choice == "3":
+            print("النتيجة =", multiply(x, y))
+        elif choice == "4":
+            print("النتيجة =", divide(x, y))
+
+
+if name == "main":
+    main()
